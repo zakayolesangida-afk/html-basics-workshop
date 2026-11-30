@@ -7,10 +7,19 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <nav class="responsive-nav" aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav-list">☰ Menu</button>
+        <ul class="nav-list" id="main-nav-list">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
     <h1 id="top">Welcome to my page, Zakayo Lesangida</h1>
-    <p>My name is Zakayo Lesangida, and I am a student at Laurea University of Applied Sciences.</p>
+    <p id="about">My name is Zakayo Lesangida, and I am a student at Laurea University of Applied Sciences.</p>
     <img src="1000029338.jpg" alt="Photo of Zakayo Lesangida" width="200" height="200">
-<
+
     <h2>My hobbies</h2>
     <ul>
         <li>Playing football</li>
@@ -47,7 +56,7 @@
         </tbody>
     </table>
 
-    <h2>Contact me</h2>
+    <h2 id="contact">Contact me</h2>
     <form>
         <p>
             <label for="name">Name:</label>
@@ -60,6 +69,33 @@
         <button type="submit">Submit</button>
     </form>
 
+    <section id="workshop5" aria-labelledby="workshop5-heading">
+        <h2 id="workshop5-heading">Workshop 5: Responsive Design</h2>
+
+        <h3>Responsive two-column layout</h3>
+        <div class="responsive-container">
+            <div class="column">Column 1</div>
+            <div class="column">Column 2</div>
+        </div>
+
+        <h3>Responsive image</h3>
+        <img src="1000029338.jpg" alt="Portrait of Zakayo Lesangida" class="responsive-image">
+
+        <h3>Media query</h3>
+        <div class="media-query-box">Resize the window to see the effect</div>
+    </section>
+
     <p><a href="#top">Back to top</a></p>
+
+    <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navList = document.querySelector("#main-nav-list");
+
+        menuToggle.addEventListener("click", () => {
+            const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+            menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+            navList.classList.toggle("is-open", !isExpanded);
+        });
+    </script>
 </body>
 </html>
