@@ -1,8 +1,16 @@
-* {
-    box-sizing: border-box;
+:root {
+    --ink: #17243b;
+    --muted-ink: #52627a;
+    --accent: #4967e8;
+    --line: #e2e8f0;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
+<<<<<<< HEAD
     min-height: 100vh;
     margin: 0;
     padding: 2rem;
@@ -74,5 +82,100 @@ h1 {
 @media (max-width: 600px) {
     body {
         padding: 1rem;
+=======
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.navbar-brand {
+    color: var(--ink);
+    letter-spacing: -0.03em;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 85% 20%, rgba(116, 139, 255, 0.2), transparent 34%),
+        linear-gradient(135deg, #f3f5ff 0%, #fbfcff 55%, #eef6ff 100%);
+}
+
+.hero h1 {
+    max-width: 720px;
+    letter-spacing: -0.055em;
+}
+
+.hero-copy {
+    max-width: 620px;
+    color: var(--muted-ink);
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    max-width: 680px;
+}
+
+.section-heading h2 {
+    letter-spacing: -0.04em;
+}
+
+.grid-card {
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.grid-number {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.grid-card p {
+    color: var(--muted-ink);
+}
+
+.components-section {
+    background: #f8f9fc;
+}
+
+.component-block {
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    background: #fff;
+}
+
+.workshop-card {
+    max-width: 24rem;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+}
+
+.workshop-card .card-img-top {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+footer {
+    color: var(--muted-ink);
+    background: #fff;
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+>>>>>>> f56f29037660de4d89b33983bf3a42b3d322e7eb
     }
 }
